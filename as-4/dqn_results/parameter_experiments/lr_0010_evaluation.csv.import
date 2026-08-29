@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://hri6dparbdwt"
+
+[deps]
+
+files=["res://dqn_results/parameter_experiments/lr_0010_evaluation.total.translation", "res://dqn_results/parameter_experiments/lr_0010_evaluation.apples.translation", "res://dqn_results/parameter_experiments/lr_0010_evaluation.distance.translation", "res://dqn_results/parameter_experiments/lr_0010_evaluation.episode.translation", "res://dqn_results/parameter_experiments/lr_0010_evaluation.reason.translation", "res://dqn_results/parameter_experiments/lr_0010_evaluation.score.translation", "res://dqn_results/parameter_experiments/lr_0010_evaluation.completion.translation"]
+
+source_file="res://dqn_results/parameter_experiments/lr_0010_evaluation.csv"
+dest_files=["res://dqn_results/parameter_experiments/lr_0010_evaluation.total.translation", "res://dqn_results/parameter_experiments/lr_0010_evaluation.apples.translation", "res://dqn_results/parameter_experiments/lr_0010_evaluation.distance.translation", "res://dqn_results/parameter_experiments/lr_0010_evaluation.episode.translation", "res://dqn_results/parameter_experiments/lr_0010_evaluation.reason.translation", "res://dqn_results/parameter_experiments/lr_0010_evaluation.score.translation", "res://dqn_results/parameter_experiments/lr_0010_evaluation.completion.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

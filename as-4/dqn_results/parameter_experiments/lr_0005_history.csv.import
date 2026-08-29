@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://jk27f78ryon2"
+
+[deps]
+
+files=["res://dqn_results/parameter_experiments/lr_0005_history.total.translation", "res://dqn_results/parameter_experiments/lr_0005_history.score.translation", "res://dqn_results/parameter_experiments/lr_0005_history.apples.translation", "res://dqn_results/parameter_experiments/lr_0005_history.distance.translation", "res://dqn_results/parameter_experiments/lr_0005_history.steps.translation", "res://dqn_results/parameter_experiments/lr_0005_history.completion.translation", "res://dqn_results/parameter_experiments/lr_0005_history.epsilon.translation", "res://dqn_results/parameter_experiments/lr_0005_history.mean.translation", "res://dqn_results/parameter_experiments/lr_0005_history.training.translation"]
+
+source_file="res://dqn_results/parameter_experiments/lr_0005_history.csv"
+dest_files=["res://dqn_results/parameter_experiments/lr_0005_history.total.translation", "res://dqn_results/parameter_experiments/lr_0005_history.score.translation", "res://dqn_results/parameter_experiments/lr_0005_history.apples.translation", "res://dqn_results/parameter_experiments/lr_0005_history.distance.translation", "res://dqn_results/parameter_experiments/lr_0005_history.steps.translation", "res://dqn_results/parameter_experiments/lr_0005_history.completion.translation", "res://dqn_results/parameter_experiments/lr_0005_history.epsilon.translation", "res://dqn_results/parameter_experiments/lr_0005_history.mean.translation", "res://dqn_results/parameter_experiments/lr_0005_history.training.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

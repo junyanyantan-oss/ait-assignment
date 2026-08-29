@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://d1kwfyopc8xdn"
+
+[deps]
+
+files=["res://dqn_results/evaluation.total.translation", "res://dqn_results/evaluation.apples.translation", "res://dqn_results/evaluation.distance.translation", "res://dqn_results/evaluation.episode.translation", "res://dqn_results/evaluation.reason.translation", "res://dqn_results/evaluation.score.translation", "res://dqn_results/evaluation.completion.translation", "res://dqn_results/evaluation.evaluation.translation"]
+
+source_file="res://dqn_results/evaluation.csv"
+dest_files=["res://dqn_results/evaluation.total.translation", "res://dqn_results/evaluation.apples.translation", "res://dqn_results/evaluation.distance.translation", "res://dqn_results/evaluation.episode.translation", "res://dqn_results/evaluation.reason.translation", "res://dqn_results/evaluation.score.translation", "res://dqn_results/evaluation.completion.translation", "res://dqn_results/evaluation.evaluation.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

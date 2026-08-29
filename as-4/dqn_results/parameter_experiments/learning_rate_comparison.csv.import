@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://bvu1teok7r58x"
+
+[deps]
+
+files=["res://dqn_results/parameter_experiments/learning_rate_comparison.learning.translation", "res://dqn_results/parameter_experiments/learning_rate_comparison.final.translation", "res://dqn_results/parameter_experiments/learning_rate_comparison.test.translation", "res://dqn_results/parameter_experiments/learning_rate_comparison.test.translation", "res://dqn_results/parameter_experiments/learning_rate_comparison.test.translation", "res://dqn_results/parameter_experiments/learning_rate_comparison.test.translation", "res://dqn_results/parameter_experiments/learning_rate_comparison.training.translation"]
+
+source_file="res://dqn_results/parameter_experiments/learning_rate_comparison.csv"
+dest_files=["res://dqn_results/parameter_experiments/learning_rate_comparison.learning.translation", "res://dqn_results/parameter_experiments/learning_rate_comparison.final.translation", "res://dqn_results/parameter_experiments/learning_rate_comparison.test.translation", "res://dqn_results/parameter_experiments/learning_rate_comparison.test.translation", "res://dqn_results/parameter_experiments/learning_rate_comparison.test.translation", "res://dqn_results/parameter_experiments/learning_rate_comparison.test.translation", "res://dqn_results/parameter_experiments/learning_rate_comparison.training.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true
